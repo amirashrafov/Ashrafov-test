@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASHRAFOV. — Amir Ashrafov | Official Personal Website</title>
+  <meta name="description" content="Official personal website of Amir Ashrafov. Direct links to official social channels, contacts, and voluntary support.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ASHRAFOV.">
+  <meta property="og:title" content="ASHRAFOV. — Amir Ashrafov | Official Personal Website">
+  <meta property="og:description" content="Official personal website of Amir Ashrafov. Direct links to official social channels, contacts, and voluntary support.">
+  <meta property="og:url" content="https://ashrafov.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ASHRAFOV. — Amir Ashrafov">
+  <meta name="twitter:description" content="Official personal website of Amir Ashrafov. Direct links to official social channels, contacts, and voluntary support.">
+
+  <link rel="canonical" href="https://ashrafov.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ashrafov_lang');
+        var supported = ['en', 'ru', 'uz'];
+        var lang = 'en';
+        if (saved && supported.indexOf(saved) !== -1) {
+          lang = saved;
+        } else {
+          var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+          for (var i = 0; i < langs.length; i++) {
+            var code = String(langs[i]).toLowerCase().split('-')[0];
+            if (supported.indexOf(code) !== -1) {
+              lang = code;
+              break;
+            }
+          }
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.setAttribute('data-lang', lang);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="ASHRAFOV. — Home" data-i18n-aria="brandAria">
+        ASHRAFOV<span class="accent-dot">.</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-aria="primaryNavAria">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link" data-i18n="navHome">HOME</a></li>
+            <li><a href="#socials" class="nav-link" data-i18n="navSocials">SOCIALS</a></li>
+            <li><a href="#contact" class="nav-link" data-i18n="navContact">CONTACT</a></li>
+            <li><a href="#support" class="nav-link" data-i18n="navSupport">SUPPORT</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="langSelectorAria">
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang-btn="ru" aria-pressed="false" lang="ru">RU</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang-btn="uz" aria-pressed="false" lang="uz">UZ</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+          data-i18n-aria="menuToggleAria"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 1. HOME -->
+    <section id="home" class="section hero-section" aria-labelledby="hero-brand">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="eyebrow" data-i18n="heroEyebrow">OFFICIAL DIGITAL HEADQUARTERS</p>
+          <h1 id="hero-brand" class="hero-brand">
+            ASHRAFOV<span class="accent-dot">.</span>
+          </h1>
+          <p class="hero-name">AMIR ASHRAFOV</p>
+          <div class="hero-divider" aria-hidden="true"></div>
+          <p class="hero-description" data-i18n="heroDescription">
+            Official personal website of Amir Ashrafov. Verified platforms, direct channels, and contact information.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SOCIALS -->
+    <section id="socials" class="section" aria-labelledby="socials-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index" aria-hidden="true">01</span>
+          <h2 id="socials-heading" class="section-title" data-i18n="socialsTitle">SOCIALS</h2>
+        </header>
+
+        <div class="socials-grid">
+          <!-- Group 1: SOCIAL MEDIA -->
+          <div class="link-group reveal">
+            <h3 class="group-title" data-i18n="groupSocialMedia">SOCIAL MEDIA</h3>
+            <ul class="directory-list">
+              <li class="directory-item">
+                <a
+                  href="https://www.instagram.com/amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram (opens in a new tab)"
+                  data-platform="Instagram"
+                >
+                  <span class="platform-name">Instagram</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://t.me/amir_ashrafov_tg"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Telegram (opens in a new tab)"
+                  data-platform="Telegram"
+                >
+                  <span class="platform-name">Telegram</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://www.facebook.com/amir.ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook (opens in a new tab)"
+                  data-platform="Facebook"
+                >
+                  <span class="platform-name">Facebook</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://vk.ru/amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="VK (opens in a new tab)"
+                  data-platform="VK"
+                >
+                  <span class="platform-name">VK</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://x.com/amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X (opens in a new tab)"
+                  data-platform="X"
+                >
+                  <span class="platform-name">X</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 2: YOUTUBE & STREAMING -->
+          <div class="link-group reveal">
+            <h3 class="group-title" data-i18n="groupYoutubeStreaming">YOUTUBE &amp; STREAMING</h3>
+            <ul class="directory-list">
+              <li class="directory-item">
+                <a
+                  href="https://youtube.com/@amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube — Main (opens in a new tab)"
+                  data-platform="YouTube"
+                  data-yt-role="ytMain"
+                >
+                  <span class="platform-name">
+                    YouTube <span class="platform-tag" data-i18n="ytMain">Main</span>
+                  </span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://youtube.com/@ashrafov_music"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube — Music (opens in a new tab)"
+                  data-platform="YouTube"
+                  data-yt-role="ytMusic"
+                >
+                  <span class="platform-name">
+                    YouTube <span class="platform-tag" data-i18n="ytMusic">Music</span>
+                  </span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://www.youtube.com/@ashrafov_games"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube — Gaming (opens in a new tab)"
+                  data-platform="YouTube"
+                  data-yt-role="ytGaming"
+                >
+                  <span class="platform-name">
+                    YouTube <span class="platform-tag" data-i18n="ytGaming">Gaming</span>
+                  </span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://www.twitch.tv/amirashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitch (opens in a new tab)"
+                  data-platform="Twitch"
+                >
+                  <span class="platform-name">Twitch</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Group 3: ENTERTAINMENT & GAMING -->
+          <div class="link-group reveal">
+            <h3 class="group-title" data-i18n="groupEntertainmentGaming">ENTERTAINMENT &amp; GAMING</h3>
+            <ul class="directory-list">
+              <li class="directory-item">
+                <a
+                  href="https://mustapp.com/@amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Must (opens in a new tab)"
+                  data-platform="Must"
+                >
+                  <span class="platform-name">Must</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://steamcommunity.com/id/amir_ashrafov"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Steam (opens in a new tab)"
+                  data-platform="Steam"
+                >
+                  <span class="platform-name">Steam</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+              <li class="directory-item">
+                <a
+                  href="https://store.epicgames.com/u/bdb0934451c24896b9075259d40c7e22"
+                  class="directory-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Epic Games (opens in a new tab)"
+                  data-platform="Epic Games"
+                >
+                  <span class="platform-name">Epic Games</span>
+                  <span class="link-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index" aria-hidden="true">02</span>
+          <h2 id="contact-heading" class="section-title" data-i18n="contactTitle">CONTACT</h2>
+        </header>
+
+        <div class="contact-list reveal">
+          <a
+            href="https://t.me/amir_ashrafov"
+            class="contact-row"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram — Personal contact (opens in a new tab)"
+            data-contact-type="telegram"
+          >
+            <div class="contact-meta">
+              <span class="contact-label" data-i18n="contactPersonalLabel">Personal contact</span>
+              <span class="contact-platform">Telegram</span>
+            </div>
+            <div class="contact-action">
+              <span class="contact-cta" data-i18n="contactOpenTelegram">Direct message</span>
+              <span class="link-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a
+            href="mailto:cooperation@ashrafov.com"
+            class="contact-row"
+            aria-label="Email — Business cooperation: cooperation@ashrafov.com"
+            data-contact-type="email"
+          >
+            <div class="contact-meta">
+              <span class="contact-label" data-i18n="contactBusinessLabel">Business cooperation</span>
+              <span class="contact-platform">cooperation@ashrafov.com</span>
+            </div>
+            <div class="contact-action">
+              <span class="contact-cta" data-i18n="contactSendEmail">Send email</span>
+              <span class="link-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SUPPORT -->
+    <section id="support" class="section" aria-labelledby="support-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-index" aria-hidden="true">03</span>
+          <h2 id="support-heading" class="section-title" data-i18n="supportTitle">SUPPORT</h2>
+        </header>
+
+        <p class="support-intro reveal" data-i18n="supportIntro">
+          If you appreciate what I do, you are welcome to support me. Any support is strictly voluntary and carries no obligations.
+        </p>
+
+        <div class="support-grid reveal">
+          <!-- Method 1: DonationAlerts -->
+          <a
+            href="https://www.donationalerts.com/r/amir_ashrafov"
+            class="support-row"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="DonationAlerts (opens in a new tab)"
+            data-platform="DonationAlerts"
+          >
+            <div class="support-info">
+              <span class="support-name">DonationAlerts</span>
+              <span class="support-sub" data-i18n="supportExternalPlatform">Voluntary contribution platform</span>
+            </div>
+            <span class="link-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+
+          <!-- Method 2: Buy Me a Coffee -->
+          <a
+            href="https://www.buymeacoffee.com/amirashrafov"
+            class="support-row"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buy Me a Coffee (opens in a new tab)"
+            data-platform="Buy Me a Coffee"
+          >
+            <div class="support-info">
+              <span class="support-name">Buy Me a Coffee</span>
+              <span class="support-sub" data-i18n="supportExternalPlatform">Voluntary contribution platform</span>
+            </div>
+            <span class="link-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+
+          <!-- Method 3: USDT — TRON (TRC20) -->
+          <div class="crypto-block" role="region" aria-labelledby="crypto-title">
+            <div class="crypto-top">
+              <div class="crypto-heading-group">
+                <h3 id="crypto-title" class="support-name">USDT — TRON (TRC20)</h3>
+                <span class="network-badge">TRON / TRC20</span>
+              </div>
+              <p class="crypto-warning" data-i18n="cryptoWarning">
+                Important: Send USDT via the TRON (TRC20) network only.
+              </p>
+            </div>
+
+            <div class="wallet-bar">
+              <code class="wallet-address" id="usdt-wallet">TEtMnc9ncvWmGp2X59x2iomNLcppw1crz4</code>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-wallet-btn"
+                data-copy-target="TEtMnc9ncvWmGp2X59x2iomNLcppw1crz4"
+                aria-label="Copy USDT TRON (TRC20) wallet address"
+                data-i18n-aria="copyButtonAria"
+              >
+                <span class="copy-btn-text" data-i18n="copyButton">Copy address</span>
+              </button>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">ASHRAFOV<span class="accent-dot">.</span></span>
+        <span class="footer-copy" data-i18n="footerRights">&copy; 2026 AMIR ASHRAFOV. All rights reserved.</span>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">Official personal headquarters — ashrafov.com</p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
